@@ -1,0 +1,321 @@
+/* Novo design dark com tema verde como cor primária */
+:root {
+  /* Updated color palette to dark theme with green as primary color */
+  --cor-primaria: #10b981;
+  --cor-secundaria: #059669;
+  --cor-sucesso: #34d399;
+  --cor-perigo: #ef4444;
+  --cor-aviso: #f59e0b;
+  --cor-fundo: #0f172a;
+  --cor-card: #1e293b;
+  --cor-texto: #e2e8f0;
+  --cor-texto-secundario: #94a3b8;
+  --cor-borda: #334155;
+  --cor-hover: #1a2332;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+  /* Applied dark background and light text colors */
+  background-color: var(--cor-fundo);
+  color: var(--cor-texto);
+}
+
+html {
+  background-color: var(--cor-fundo);
+}
+
+/* Updated gradient to use green primary color */
+.bg-gradient {
+  background: linear-gradient(135deg, var(--cor-primaria) 0%, var(--cor-secundaria) 100%);
+}
+
+.card {
+  /* Styled cards for dark theme */
+  background-color: var(--cor-card);
+  border-color: var(--cor-borda);
+  border: 1px solid var(--cor-borda);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+  color: var(--cor-texto);
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  background-color: var(--cor-hover);
+  border-color: var(--cor-primaria);
+}
+
+.card-title {
+  color: var(--cor-texto);
+}
+
+.card-text {
+  color: var(--cor-texto-secundario);
+}
+
+.card-footer {
+  background-color: var(--cor-hover) !important;
+  border-color: var(--cor-borda) !important;
+}
+
+/* Updated button styles with green primary color */
+.btn-primary {
+  background: linear-gradient(135deg, var(--cor-primaria) 0%, var(--cor-secundaria) 100%);
+  border: none;
+  transition: all 0.3s ease;
+  color: #ffffff;
+}
+
+.btn-primary:hover {
+  transform: scale(1.02);
+  box-shadow: 0 10px 25px rgba(16, 185, 129, 0.4);
+  background: linear-gradient(135deg, var(--cor-secundaria) 0%, var(--cor-primaria) 100%);
+}
+
+.btn-outline-secondary {
+  color: var(--cor-texto);
+  border-color: var(--cor-borda);
+}
+
+.btn-outline-secondary:hover {
+  background-color: var(--cor-borda);
+  border-color: var(--cor-borda);
+  color: var(--cor-texto);
+}
+
+.btn-secondary {
+  background-color: var(--cor-borda);
+  border-color: var(--cor-borda);
+  color: var(--cor-texto);
+}
+
+.btn-secondary:hover {
+  background-color: var(--cor-texto-secundario);
+  border-color: var(--cor-texto-secundario);
+}
+
+/* Dark theme navbar styling */
+.navbar {
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+  background-color: var(--cor-card) !important;
+  border-bottom: 1px solid var(--cor-borda);
+}
+
+.navbar-brand {
+  color: var(--cor-primaria) !important;
+  font-weight: bold;
+}
+
+.nav-link {
+  color: var(--cor-texto) !important;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: var(--cor-primaria) !important;
+}
+
+/* Updated evento card styles for dark theme */
+.evento-card {
+  transition: all 0.3s ease;
+  border: 1px solid var(--cor-borda);
+  overflow: hidden;
+}
+
+.evento-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 35px rgba(16, 185, 129, 0.15);
+  border-color: var(--cor-primaria);
+}
+
+.badge-admin {
+  background: linear-gradient(135deg, #f59e0b 0%, #ef4444 100%);
+  color: white;
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.75rem;
+}
+
+.badge {
+  background-color: var(--cor-primaria) !important;
+  color: #ffffff !important;
+}
+
+.badge.bg-warning {
+  background-color: var(--cor-aviso) !important;
+  color: #000000 !important;
+}
+
+/* Dark theme table styling */
+.table-hover tbody tr:hover {
+  background-color: rgba(16, 185, 129, 0.1);
+  transform: scale(1.01);
+  transition: all 0.2s ease;
+}
+
+.table {
+  color: var(--cor-texto);
+  border-color: var(--cor-borda);
+}
+
+.table thead {
+  border-bottom-color: var(--cor-borda);
+  background-color: var(--cor-hover);
+}
+
+.table th {
+  color: var(--cor-primaria);
+  border-color: var(--cor-borda);
+}
+
+.table td {
+  border-color: var(--cor-borda);
+}
+
+/* Dark theme form controls */
+.form-control,
+.form-select {
+  background-color: var(--cor-hover);
+  border-color: var(--cor-borda);
+  color: var(--cor-texto);
+}
+
+.form-control:focus,
+.form-select:focus {
+  background-color: var(--cor-hover);
+  border-color: var(--cor-primaria);
+  color: var(--cor-texto);
+  box-shadow: 0 0 0 0.25rem rgba(16, 185, 129, 0.25);
+}
+
+.form-label {
+  color: var(--cor-texto);
+}
+
+.input-group-text {
+  background-color: var(--cor-hover);
+  border-color: var(--cor-borda);
+  color: var(--cor-primaria);
+}
+
+/* Dark theme alert styling */
+.alert {
+  border-color: var(--cor-borda);
+}
+
+.alert-success {
+  background-color: rgba(16, 185, 129, 0.1);
+  border-color: var(--cor-primaria);
+  color: var(--cor-sucesso);
+}
+
+.alert-danger {
+  background-color: rgba(239, 68, 68, 0.1);
+  border-color: #ef4444;
+  color: #fecaca;
+}
+
+.alert-info {
+  background-color: rgba(59, 130, 246, 0.1);
+  border-color: #3b82f6;
+  color: #93c5fd;
+}
+
+.alert-warning {
+  background-color: rgba(245, 158, 11, 0.1);
+  border-color: var(--cor-aviso);
+  color: #fcd34d;
+}
+
+.alert-dismissible .btn-close {
+  filter: invert(1);
+}
+
+/* Map container styling */
+.mapa-container {
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+  border: 1px solid var(--cor-borda);
+}
+
+/* Animation for fade-in effect */
+.fade-in {
+  animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Text color utilities for dark theme */
+.text-primary {
+  color: var(--cor-primaria) !important;
+}
+
+.text-muted {
+  color: var(--cor-texto-secundario) !important;
+}
+
+.text-danger {
+  color: var(--cor-perigo) !important;
+}
+
+.text-white {
+  color: #ffffff !important;
+}
+
+.text-dark {
+  color: var(--cor-texto) !important;
+}
+
+/* Background utilities */
+.bg-light {
+  background-color: var(--cor-fundo) !important;
+}
+
+.bg-white {
+  background-color: var(--cor-card) !important;
+  border-color: var(--cor-borda);
+}
+
+.bg-primary {
+  background: linear-gradient(135deg, var(--cor-primaria) 0%, var(--cor-secundaria) 100%) !important;
+}
+
+.shadow-sm {
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.3) !important;
+}
+
+.shadow-lg {
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.5) !important;
+}
+
+/* Spinner styling */
+.spinner-border {
+  border-color: var(--cor-borda);
+  border-right-color: var(--cor-primaria);
+}
+
+/* Modal styling */
+.modal-content {
+  background-color: var(--cor-card);
+  border-color: var(--cor-borda);
+  color: var(--cor-texto);
+}
+
+.modal-header {
+  border-bottom-color: var(--cor-borda);
+}
+
+.modal-footer {
+  border-top-color: var(--cor-borda);
+}
